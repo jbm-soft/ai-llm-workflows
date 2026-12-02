@@ -14,5 +14,13 @@
     "filename": "producer.py",
     "summary": "Reusable Python module featuring `_font` (`producer.py`).",
     "published_at": "2026-11-29T19:17:50"
+  },
+  {
+    "id": "260325-random-excel-handler-b86c7d",
+    "dir_name": "260325-random-excel-handler",
+    "language": "Python",
+    "filename": "excel_handler.py",
+    "summary": "사용처마다 “매수” 또는 “수량” 헤더를 쓸 수 있으므로 둘 다 허용합니다.",
+    "published_at": "2026-12-02T09:17:55"
   }
 ]
