@@ -22,5 +22,13 @@
     "filename": "excel_handler.py",
     "summary": "사용처마다 “매수” 또는 “수량” 헤더를 쓸 수 있으므로 둘 다 허용합니다.",
     "published_at": "2026-12-02T09:17:55"
+  },
+  {
+    "id": "auto-blog-package-builder-57dc15",
+    "dir_name": "auto-blog-package-builder",
+    "language": "Python",
+    "filename": "package_builder.py",
+    "summary": "Reusable Python module featuring `_esc` (`package_builder.py`).",
+    "published_at": "2026-12-10T09:17:46"
   }
 ]
