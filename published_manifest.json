@@ -30,5 +30,13 @@
     "filename": "package_builder.py",
     "summary": "Reusable Python module featuring `_esc` (`package_builder.py`).",
     "published_at": "2026-12-10T09:17:46"
+  },
+  {
+    "id": "jbmsoft-global-apps-capture-flow-92c6ae",
+    "dir_name": "jbmsoft-global-apps-capture-flow",
+    "language": "Python",
+    "filename": "capture_flow.py",
+    "summary": "Reusable Python module featuring `adb` (`capture_flow.py`).",
+    "published_at": "2026-12-27T19:17:31"
   }
 ]
